@@ -1,0 +1,44 @@
+🧠 Simple Quiz App
+
+A simple and interactive Quiz Application built using HTML, CSS, and JavaScript.
+This project displays multiple-choice questions, allows users to select answers, shows which ones are correct or incorrect, and displays the final score at the end.
+
+🚀 Features
+
+🎯 Multiple-choice questions
+
+✅ Instant answer feedback (correct/incorrect colors)
+
+🧾 Score tracking system
+
+🔁 Restart quiz option
+
+💡 Clean and beginner-friendly JavaScript logic
+
+🛠️ Technologies Used
+
+HTML – Structure of the quiz
+
+CSS – Styling for buttons and layout
+
+JavaScript  – Handles logic and interactivity
+
+📂 Project Structure
+📁 quiz-app/
+│
+├── index.html          # Main HTML file
+├── style.css           # Styles for the quiz UI
+├── script.js           # Core quiz logic (questions & functionality)
+└── README.md           # Project documentation
+
+🧩 How It Works
+
+The quiz starts automatically when the page loads.
+
+Each question has 4 answer options.
+
+Clicking an answer highlights it as green (correct) or red (incorrect).
+
+The Next button loads the next question.
+
+After the last question, your final score is displayed, and you can play again.
